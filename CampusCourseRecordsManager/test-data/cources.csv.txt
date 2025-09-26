@@ -1,0 +1,5 @@
+Code,Title,Credits,Instructor,Department,Semester
+CS101,Introduction to Programming,3,Dr. Smith,Computer Science,FALL
+MATH201,Calculus I,4,Dr. Johnson,Mathematics,SPRING
+PHY101,Physics Fundamentals,3,Dr. Wilson,Physics,SUMMER
+ENG101,English Composition,2,Dr. Davis,English,FALL
